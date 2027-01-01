@@ -1,0 +1,11 @@
+{
+  "step": 8500,
+  "parameters": 105472,
+  "eval_characters": 22560,
+  "validation_loss": 1.0619815699597623,
+  "validation_perplexity": 2.8920962058982695,
+  "bigram_loss": 1.7518784302647479,
+  "bigram_perplexity": 5.765422454752401,
+  "causality_max_error": 0.0,
+  "checkpoint_finite": true
+}

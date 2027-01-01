@@ -1,0 +1,17 @@
+{"learning_rate": 0.0007, "chars": ["\n", " ", ",", ".", "A", "I", "L", "T", "a", "b", "c", "d", "e", "f", "g", "h", "i", "k", "l", "m", "n", "o", "p", "r", "s", "t", "u", "v", "w", "x", "y", "z"], "d": 64, "context": 48, "heads": 4, "layers": 2, "parameters": 105472, "train_chars": 203427, "val_chars": 22573, "dataset": "Original synthetic astronomy-themed sentences, distinct sentence split; template reuse", "batch": 8, "backend": "NumPy CPU"}
+step    0 | train 3.4829 | val 3.4866 | ppl 32.68 | 0.0s
+step  200 | train 1.4612 | val 1.4623 | ppl 4.32 | 0.7s
+step  400 | train 1.4496 | val 1.4460 | ppl 4.25 | 1.3s
+step  600 | train 1.4899 | val 1.4765 | ppl 4.38 | 1.8s
+step  800 | train 1.7842 | val 1.7524 | ppl 5.77 | 2.4s
+step 1000 | train 1.7668 | val 1.7615 | ppl 5.82 | 3.0s
+step 1200 | train 1.9125 | val 1.8831 | ppl 6.57 | 3.5s
+step 1400 | train 1.8163 | val 1.7933 | ppl 6.01 | 4.0s
+step 1600 | train 1.7578 | val 1.7213 | ppl 5.59 | 4.5s
+step 1800 | train 1.7612 | val 1.7288 | ppl 5.63 | 5.1s
+step 2000 | train 1.7444 | val 1.7283 | ppl 5.63 | 5.7s
+step 2200 | train 1.7123 | val 1.6941 | ppl 5.44 | 6.2s
+step 2400 | train 1.7101 | val 1.6898 | ppl 5.42 | 6.7s
+The telescope ileorats ben s. nis thilowaches tache st ter the thes aneroky.
+A thene t ascopeale alelaroobe t pat t theropleleneathe when. t scobs te whe pe s as the wst tele the the me ar.
+A It

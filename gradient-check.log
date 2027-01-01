@@ -1,0 +1,11 @@
+token analytic 0.157631 numeric 0.157714 error 8.3e-05
+position analytic 0.192444 numeric 0.192881 error 0.000437
+out analytic 0.21157 numeric 0.211477 error 9.3e-05
+0.qkv analytic 0.015617 numeric 0.015616 error 1e-06
+0.proj analytic -0.012544 numeric -0.012398 error 0.000146
+0.up analytic 0.021689 numeric 0.021577 error 0.000112
+0.down analytic -0.014778 numeric -0.014663 error 0.000115
+1.qkv analytic -0.016688 numeric -0.016928 error 0.00024
+1.proj analytic -0.012214 numeric -0.012398 error 0.000184
+1.up analytic 0.025788 numeric 0.025749 error 3.9e-05
+1.down analytic -0.02168 numeric -0.021815 error 0.000135

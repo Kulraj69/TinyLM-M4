@@ -1,0 +1,107 @@
+{"chars": ["\n", " ", ",", ".", "A", "I", "L", "T", "a", "b", "c", "d", "e", "f", "g", "h", "i", "k", "l", "m", "n", "o", "p", "r", "s", "t", "u", "v", "w", "x", "y", "z"], "d": 64, "context": 48, "heads": 4, "layers": 2, "parameters": 105472, "train_chars": 203427, "val_chars": 22573, "dataset": "Original synthetic astronomy-themed sentences, distinct sentence split; template reuse", "batch": 8, "backend": "NumPy CPU"}
+train.py:52: RuntimeWarning: divide by zero encountered in matmul
+  q,k,v=np.split(y@p[prefix+'qkv'],3,axis=-1)
+train.py:52: RuntimeWarning: overflow encountered in matmul
+  q,k,v=np.split(y@p[prefix+'qkv'],3,axis=-1)
+train.py:52: RuntimeWarning: invalid value encountered in matmul
+  q,k,v=np.split(y@p[prefix+'qkv'],3,axis=-1)
+train.py:54: RuntimeWarning: divide by zero encountered in matmul
+  a=softmax((q@k.swapaxes(-1,-2)) / math.sqrt(n)+mask)
+train.py:54: RuntimeWarning: overflow encountered in matmul
+  a=softmax((q@k.swapaxes(-1,-2)) / math.sqrt(n)+mask)
+train.py:54: RuntimeWarning: invalid value encountered in matmul
+  a=softmax((q@k.swapaxes(-1,-2)) / math.sqrt(n)+mask)
+train.py:55: RuntimeWarning: divide by zero encountered in matmul
+  z=(a@v).transpose(0,2,1,3).reshape(b,t,d)
+train.py:55: RuntimeWarning: overflow encountered in matmul
+  z=(a@v).transpose(0,2,1,3).reshape(b,t,d)
+train.py:55: RuntimeWarning: invalid value encountered in matmul
+  z=(a@v).transpose(0,2,1,3).reshape(b,t,d)
+train.py:56: RuntimeWarning: divide by zero encountered in matmul
+  x=x+z@p[prefix+'proj']
+train.py:56: RuntimeWarning: overflow encountered in matmul
+  x=x+z@p[prefix+'proj']
+train.py:56: RuntimeWarning: invalid value encountered in matmul
+  x=x+z@p[prefix+'proj']
+train.py:57: RuntimeWarning: divide by zero encountered in matmul
+  y2,r2=ln(x); u=y2@p[prefix+'up']; f=np.maximum(u,0)
+train.py:57: RuntimeWarning: overflow encountered in matmul
+  y2,r2=ln(x); u=y2@p[prefix+'up']; f=np.maximum(u,0)
+train.py:57: RuntimeWarning: invalid value encountered in matmul
+  y2,r2=ln(x); u=y2@p[prefix+'up']; f=np.maximum(u,0)
+train.py:58: RuntimeWarning: divide by zero encountered in matmul
+  x=x+f@p[prefix+'down']
+train.py:58: RuntimeWarning: overflow encountered in matmul
+  x=x+f@p[prefix+'down']
+train.py:58: RuntimeWarning: invalid value encountered in matmul
+  x=x+f@p[prefix+'down']
+train.py:60: RuntimeWarning: divide by zero encountered in matmul
+  y,r=ln(x); logits=y@p['out']
+train.py:60: RuntimeWarning: overflow encountered in matmul
+  y,r=ln(x); logits=y@p['out']
+train.py:60: RuntimeWarning: invalid value encountered in matmul
+  y,r=ln(x); logits=y@p['out']
+step    0 | train 3.4829 | val 3.4866 | ppl 32.68 | 0.0s
+train.py:71: RuntimeWarning: divide by zero encountered in matmul
+  def dot(a,b):return a.reshape(-1,a.shape[-1]).T@b.reshape(-1,b.shape[-1])
+train.py:71: RuntimeWarning: overflow encountered in matmul
+  def dot(a,b):return a.reshape(-1,a.shape[-1]).T@b.reshape(-1,b.shape[-1])
+train.py:71: RuntimeWarning: invalid value encountered in matmul
+  def dot(a,b):return a.reshape(-1,a.shape[-1]).T@b.reshape(-1,b.shape[-1])
+train.py:72: RuntimeWarning: divide by zero encountered in matmul
+  g['out']=dot(y,dl); dx=lnback(dl@p['out'].T,y,r)
+train.py:72: RuntimeWarning: overflow encountered in matmul
+  g['out']=dot(y,dl); dx=lnback(dl@p['out'].T,y,r)
+train.py:72: RuntimeWarning: invalid value encountered in matmul
+  g['out']=dot(y,dl); dx=lnback(dl@p['out'].T,y,r)
+train.py:76: RuntimeWarning: divide by zero encountered in matmul
+  du=(dx@p[pre+'down'].T)*(u>0)
+train.py:76: RuntimeWarning: overflow encountered in matmul
+  du=(dx@p[pre+'down'].T)*(u>0)
+train.py:76: RuntimeWarning: invalid value encountered in matmul
+  du=(dx@p[pre+'down'].T)*(u>0)
+train.py:78: RuntimeWarning: divide by zero encountered in matmul
+  dx=dx+lnback(du@p[pre+'up'].T,y2,r2)
+train.py:78: RuntimeWarning: overflow encountered in matmul
+  dx=dx+lnback(du@p[pre+'up'].T,y2,r2)
+train.py:78: RuntimeWarning: invalid value encountered in matmul
+  dx=dx+lnback(du@p[pre+'up'].T,y2,r2)
+train.py:80: RuntimeWarning: divide by zero encountered in matmul
+  dz=(dx@p[pre+'proj'].T).reshape(b,t,h,n).transpose(0,2,1,3)
+train.py:80: RuntimeWarning: overflow encountered in matmul
+  dz=(dx@p[pre+'proj'].T).reshape(b,t,h,n).transpose(0,2,1,3)
+train.py:80: RuntimeWarning: invalid value encountered in matmul
+  dz=(dx@p[pre+'proj'].T).reshape(b,t,h,n).transpose(0,2,1,3)
+train.py:81: RuntimeWarning: divide by zero encountered in matmul
+  da=dz@v.swapaxes(-1,-2); dv=a.swapaxes(-1,-2)@dz
+train.py:81: RuntimeWarning: overflow encountered in matmul
+  da=dz@v.swapaxes(-1,-2); dv=a.swapaxes(-1,-2)@dz
+train.py:81: RuntimeWarning: invalid value encountered in matmul
+  da=dz@v.swapaxes(-1,-2); dv=a.swapaxes(-1,-2)@dz
+train.py:83: RuntimeWarning: divide by zero encountered in matmul
+  dq=ds@k; dk=ds.swapaxes(-1,-2)@q
+train.py:83: RuntimeWarning: overflow encountered in matmul
+  dq=ds@k; dk=ds.swapaxes(-1,-2)@q
+train.py:83: RuntimeWarning: invalid value encountered in matmul
+  dq=ds@k; dk=ds.swapaxes(-1,-2)@q
+train.py:86: RuntimeWarning: divide by zero encountered in matmul
+  dx=dx+lnback(dqkv@p[pre+'qkv'].T,y,r)
+train.py:86: RuntimeWarning: overflow encountered in matmul
+  dx=dx+lnback(dqkv@p[pre+'qkv'].T,y,r)
+train.py:86: RuntimeWarning: invalid value encountered in matmul
+  dx=dx+lnback(dqkv@p[pre+'qkv'].T,y,r)
+step   40 | train 2.1057 | val 2.0999 | ppl 8.17 | 0.2s
+step   80 | train 1.7901 | val 1.7762 | ppl 5.91 | 0.3s
+step  120 | train 1.7724 | val 1.7617 | ppl 5.82 | 0.5s
+step  160 | train 1.7418 | val 1.7465 | ppl 5.73 | 0.7s
+step  200 | train 1.7294 | val 1.7224 | ppl 5.60 | 0.8s
+step  240 | train 2.0727 | val 2.0574 | ppl 7.83 | 1.0s
+step  280 | train 1.9129 | val 1.9058 | ppl 6.73 | 1.2s
+step  320 | train 1.9767 | val 1.9827 | ppl 7.26 | 1.3s
+step  360 | train 1.8708 | val 1.8650 | ppl 6.46 | 1.5s
+step  400 | train 1.9341 | val 1.9164 | ppl 6.80 | 1.7s
+The telescope n.
+Thesudift t test theatife tierbe dift the pe doves anest n.
+Aest,. The tescoonele es ghe The idiet thest.
+Athestithey. t the in.ieie zoudileaobeascdizove moobove te pe A.
+AcLT, 

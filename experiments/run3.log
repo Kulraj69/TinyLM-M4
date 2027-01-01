@@ -1,0 +1,14 @@
+{"learning_rate": 0.00015, "chars": ["\n", " ", ",", ".", "A", "I", "L", "T", "a", "b", "c", "d", "e", "f", "g", "h", "i", "k", "l", "m", "n", "o", "p", "r", "s", "t", "u", "v", "w", "x", "y", "z"], "d": 64, "context": 48, "heads": 4, "layers": 2, "parameters": 105472, "train_chars": 203427, "val_chars": 22573, "dataset": "Original synthetic astronomy-themed sentences, distinct sentence split; template reuse", "batch": 16, "backend": "NumPy CPU"}
+step    0 | train 3.4842 | val 3.4866 | ppl 32.67 | 0.0s
+step  350 | train 1.8563 | val 1.8524 | ppl 6.37 | 1.6s
+step  700 | train 1.7314 | val 1.7276 | ppl 5.63 | 3.6s
+step 1050 | train 1.5472 | val 1.5422 | ppl 4.68 | 5.1s
+step 1400 | train 1.4156 | val 1.4170 | ppl 4.12 | 6.5s
+step 1750 | train 1.3767 | val 1.3731 | ppl 3.95 | 8.2s
+step 2100 | train 1.3655 | val 1.3690 | ppl 3.93 | 9.9s
+step 2450 | train 1.3277 | val 1.3199 | ppl 3.74 | 11.7s
+step 2800 | train 1.3300 | val 1.3101 | ppl 3.71 | 13.1s
+step 3150 | train 1.2939 | val 1.2821 | ppl 3.60 | 14.5s
+step 3500 | train 1.2828 | val 1.2767 | ppl 3.58 | 15.9s
+The telescope tramobptrber ndrnd eAthelod thheriIt nes the s nestherackss the s tast t Ithelllloparas tcks th tarcuThe tlescope trs tthelathe r.
+vel iy.elone n the lowtks tcobpe she t e alllac e

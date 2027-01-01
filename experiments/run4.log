@@ -1,0 +1,12 @@
+{"learning_rate": 0.00025, "chars": ["\n", " ", ",", ".", "A", "I", "L", "T", "a", "b", "c", "d", "e", "f", "g", "h", "i", "k", "l", "m", "n", "o", "p", "r", "s", "t", "u", "v", "w", "x", "y", "z"], "d": 64, "context": 48, "heads": 4, "layers": 2, "parameters": 105472, "train_chars": 203427, "val_chars": 22573, "dataset": "Original synthetic astronomy-themed sentences, distinct sentence split; template reuse", "batch": 16, "backend": "NumPy CPU"}
+step 4000 | train 1.2941 | val 1.2935 | ppl 3.65 | 1.9s
+step 4500 | train 1.6063 | val 1.5845 | ppl 4.88 | 3.9s
+step 5000 | train 1.4934 | val 1.4726 | ppl 4.36 | 5.8s
+step 5500 | train 1.4586 | val 1.4063 | ppl 4.08 | 7.9s
+step 6000 | train 1.5068 | val 1.4578 | ppl 4.30 | 9.8s
+step 6500 | train 1.5151 | val 1.4612 | ppl 4.31 | 11.8s
+step 7000 | train 1.8509 | val 1.8049 | ppl 6.08 | 13.8s
+step 7500 | train 2.4353 | val 2.4507 | ppl 11.60 | 15.8s
+The telescope a.
+Theste ne rnlestatheloulales s baAees tes,eibbrsete boss k e eroTon o  pesinldih.TTh iehIaei
+e rTs ss stiseniroousseverobshe shes scdthelin, e reneTevtt sese the theieL ,eTaA, .

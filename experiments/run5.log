@@ -1,0 +1,13 @@
+{"learning_rate": 5e-05, "chars": ["\n", " ", ",", ".", "A", "I", "L", "T", "a", "b", "c", "d", "e", "f", "g", "h", "i", "k", "l", "m", "n", "o", "p", "r", "s", "t", "u", "v", "w", "x", "y", "z"], "d": 64, "context": 48, "heads": 4, "layers": 2, "parameters": 105472, "train_chars": 203427, "val_chars": 22573, "dataset": "Original synthetic astronomy-themed sentences, distinct sentence split; template reuse", "batch": 16, "backend": "NumPy CPU"}
+step 4000 | train 1.3041 | val 1.2871 | ppl 3.62 | 2.0s
+step 4500 | train 1.2756 | val 1.2601 | ppl 3.53 | 3.9s
+step 5000 | train 1.2652 | val 1.2511 | ppl 3.49 | 5.9s
+step 5500 | train 1.2000 | val 1.2068 | ppl 3.34 | 7.8s
+step 6000 | train 1.1892 | val 1.1950 | ppl 3.30 | 9.8s
+step 6500 | train 1.1779 | val 1.1716 | ppl 3.23 | 12.2s
+step 7000 | train 1.1251 | val 1.1373 | ppl 3.12 | 14.4s
+step 7500 | train 1.1285 | val 1.1354 | ppl 3.11 | 17.0s
+step 8000 | train 1.0887 | val 1.0950 | ppl 2.99 | 19.6s
+step 8500 | train 1.0458 | val 1.0629 | ppl 2.89 | 21.7s
+The telescope beks athe plapashe oroughe ale cr achelone rdroidrrizobs the ghelallline Itesear. id nhene ne n.
+At s sciiskyonappestrowhilathes t te oiwher s the is nesrve ne ghos theallabobe   I
